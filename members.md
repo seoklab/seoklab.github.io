@@ -81,6 +81,8 @@ Republic of Korea
 | Wonbin Lee   | Department of Chemistry, SNU                           |
 | Jinyi Hong   | Department of Chemistry, SNU                           |
 | Junwon Lee   | Department of Chemistry, SNU                           |
+| Byeonghyeon Park | Department of Chemistry, SNU                           |
+| Hyunwoo Hwang | Department of Chemistry, SNU                           |
 
 ## Administrative Assistant
 
