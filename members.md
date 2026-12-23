@@ -81,6 +81,8 @@ Republic of Korea
 | Wonbin Lee   | Department of Chemistry, SNU                           |
 | Jinyi Hong   | Department of Chemistry, SNU                           |
 | Junwon Lee   | Department of Chemistry, SNU                           |
+| Byeonghyeon Park | Department of Chemistry, SNU                           |
+| Hyunwoo Hwang | Department of Chemistry, SNU                           |
 
 ## Administrative Assistant
 
@@ -128,5 +130,5 @@ Republic of Korea
 | Jungki Yoon       | Clinical Assistant Professor, Seoul National University Hospital                        | Undergraduate Student, 2008                                 |
 | Sukki Kang        | Science Writer                                                                          | Graduate Course, 2007                                       |
 | Sangwoo Shim      | Founder & Chief Data Scientist, MakinaRocks                                             | M.S., 2007                                                  |
-| Changho Sohn      | Assistant Professor, Nano Biomedical Engineering, Y-IBS Institute, Yonsei University    | Undergraduate Student, 2006                                 |
+| Changho Sohn      | Assistant Professor, Graduate School of Medical Science and Engineering, KAIST          | Undergraduate Student, 2006                                 |
 | Heesun Han        | Associate Professor, Department of Chemistry, University of Illinois, Urbana-Champaign  | Undergraduate Student, 2006                                 |
